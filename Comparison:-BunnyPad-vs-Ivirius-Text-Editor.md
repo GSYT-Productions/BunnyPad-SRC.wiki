@@ -116,3 +116,7 @@ While Ivirius’ Discord bio includes the trans flag, this critique is **not tra
 - Personal relationships and attractions are entirely inclusive, if not composed majorly, of transgender individuals.  
 
 This ensures the discussion remains focused on **software, transparency, and usability**, rather than personal identity.
+
+
+## Important Notes
+I'm mainly adding this as a way to get the community to open their eyes, as well as perhaps help Ivirius realise some of his faults. This wiki entry is intended to HELP Ivirius, not harm.
