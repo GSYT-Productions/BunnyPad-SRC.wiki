@@ -1,1 +1,1 @@
-I'm mainly adding this as a way to get the community to open their eyes, as well as perhaps help Ivirius realise some of his faults. This wiki entry is intended to HELP Ivirius, not harm.
+All information contained in the wiki attempts to be as accurate as possible. Please open an Issue if information appears inaccurate.
