@@ -104,6 +104,10 @@ Imagine getting **shown up by someone who uses [Nyarch Linux](https://nyarchlinu
 > BunnyPad: FOSS, cross-platform, privacy-respecting, auditable, and actively maintained.  
 > Ivirius Text Editor: flashy marketing, closed code, telemetry, Discord login (required just for a server role), tabs in a basic text editor, AI features in a black box, bland naming, and secret private repos.  
 (Quote sent to us by a user who used ChatGPT to help with this comparison. This user wishes to stay anonymous, and we will continue to keep them anonymous. Any attempts to coerce or force us into giving up their contact information **_WILL BE LOGGED_**)
+
+> "Stop... Drop... Shut 'em down, open up shop." — DMX  
+> A fitting vibe for when BunnyPad clearly outshines Ivirius Text Editor in usability, privacy, and cross-platform support.
+
 ---
 
 ## 🛡 Covering Our Assets
